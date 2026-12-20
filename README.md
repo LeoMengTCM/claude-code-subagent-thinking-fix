@@ -181,3 +181,7 @@ python3 patch-claude-code-subagent-thinking.py --restore
 - **Haleclipse** — original bug analysis, AST fix, and the 2.1.114 bun-migration writeup. All credit to him; this repo just extends his approach to the binary-distribution era.
 
 > Full debugging log (in Chinese): [WRITEUP.md](WRITEUP.md) — covers the journey from the AST script failing to byte-level patching + codesign + Cometix compatibility.
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
